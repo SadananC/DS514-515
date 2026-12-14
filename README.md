@@ -83,5 +83,7 @@ Blood Pressure, Caffeine Intake (cups/day), Alcohol Consumption (drinks/week), S
 
 ---
 ## 10. แหล่งที่มาของข้อมูล (Data Source)
-
+- Dataset: Sleep Health and Lifestyle Dataset https://www.kaggle.com/datasets/uom190346a/sleep-health-and-lifestyle-dataset
+- Source: Kaggle, AI generate เพิ่มเติม 4 column คือ Caffeine Intake (cups/day), Alcohol Consumption (drinks/week), Screen Time Before Bed (mins), Last Meal Before Bed (hours)
+- ข้อมูลถูกจัดเตรียมสำหรับงาน Classification
 
