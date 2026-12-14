@@ -29,11 +29,7 @@ Sleep Data set
 
 
 ### 3.2 สมมติฐาน
-
-1. Blood Pressure
-2. Caffeine Intake (cups/day) or Alcohol Consumption (drinks/week)
-3. Screen Time Before Bed (mins) vs Last Meal Before Bed (hours)
-4. Stress Level
+พฤติกรรมการใช้ชีวิตและปัจจัยด้านสุขภาพ (เช่น ความดันโลหิต การดื่มกาแฟและแอลกอฮอล์ การใช้หน้าจอก่อนนอน ระยะห่างของมื้ออาหารก่อนนอน และระดับความเครียด) มีความสัมพันธ์กับระยะเวลาการนอนหลับและแนวโน้มการเกิดภาวะผิดปกติเกี่ยวกับการนอนหลับ
 
 ---
 ## 4. Data Dictionary 
