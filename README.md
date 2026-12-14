@@ -32,15 +32,15 @@ Sleep Data set
 Blood Pressure, Caffeine Intake (cups/day), Alcohol Consumption (drinks/week), Screen Time Before Bed (mins), Last Meal Before Bed (hours) เป็นปัจจัยที่ส่งผลทำให้เกิดโรคเกี่ยวกับการนอน
 
 ---
+## 4. Data Dictionary 
+### ตัวแปรเป้าหมาย (Target Variable)
 
-## 4. แหล่งที่มาของข้อมูล (Data Source)
--
--
--
+
+### Features
 
 ---
 
-## 5. รายละเอียดข้อมูล (Dataset Description)
+## 5. การวิเคราะห์ข้อมูลเชิงสำรวจ ( EDA)
 
 ### ตัวแปรเป้าหมาย (Target Variable)
 * `ชื่อคอลัมน์เป้าหมาย` (ประเภทข้อมูล): คำอธิบายความหมาย (เช่น `1` = เกิดเหตุการณ์, `0` = ไม่เกิดเหตุการณ์)
@@ -54,7 +54,7 @@ Blood Pressure, Caffeine Intake (cups/day), Alcohol Consumption (drinks/week), S
 
 ---
 
-## 6. การวิเคราะห์ข้อมูลเชิงสำรวจ (EDA)
+## 6. Data preprocessing 
 สรุปสิ่งที่ค้นพบจากการสำรวจข้อมูลเบื้องต้น:
 * **การกระจายตัวของ Target (Class Balance):** ระบุสัดส่วนของข้อมูลเป้าหมาย (เช่น กลุ่ม 1 มี 55% และกลุ่ม 0 มี 45%)
 * **ความสัมพันธ์ของตัวแปร (Correlation):** ระบุตัวแปรที่มีความสัมพันธ์กับตัวแปรเป้าหมายอย่างมีนัยสำคัญ
@@ -82,9 +82,6 @@ Blood Pressure, Caffeine Intake (cups/day), Alcohol Consumption (drinks/week), S
 
 
 ---
-## 10. ข้อเสนอแนะ (Recommendations)
+## 10. แหล่งที่มาของข้อมูล (Data Source)
 
 
-
----
-## 11. เครื่องมือที่ใช้ (Tools & Libraries)
