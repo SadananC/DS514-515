@@ -45,7 +45,7 @@ Blood Pressure, Caffeine Intake (cups/day), Alcohol Consumption (drinks/week), S
 ## ตัวแปรเป้าหมาย (Target Variable)
 * `ชื่อคอลัมน์เป้าหมาย` (ประเภทข้อมูล): คำอธิบายความหมาย (เช่น `1` = เกิดเหตุการณ์, `0` = ไม่เกิดเหตุการณ์)
 
-### ตัวแปรอิสระ (Features)
+## ตัวแปรอิสระ (Features)
 | ชื่อตัวแปร (Feature) | ประเภทข้อมูล (Data Type) | คำอธิบาย (Description) |
 | :--- | :--- | :--- |
 | `Feature_1` | Integer / Float | คำอธิบายตัวแปรที่ 1 |
