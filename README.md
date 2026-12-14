@@ -29,9 +29,7 @@ Sleep Data set
 
 
 ### 3.2 สมมติฐาน
-<img width="1408" height="768" alt="image_62305bd8" src="https://github.com/user-attachments/assets/879e5a87-3292-4d0d-9fb2-4680e2b9dda3" />
 
-จากกราฟ Correlation ปัจจัย 4 ข้อนี้ส่งผลทำให้เกิดโรคเกี่ยวกับการนอนจริงหรือไม่?
 1. Blood Pressure
 2. Caffeine Intake (cups/day) or Alcohol Consumption (drinks/week)
 3. Screen Time Before Bed (mins) vs Last Meal Before Bed (hours)
@@ -81,6 +79,7 @@ Sleep Data set
 สรุปสิ่งที่ค้นพบจากการสำรวจข้อมูลเบื้องต้น:
 * **การกระจายตัวของ Target (Class Balance):** ระบุสัดส่วนของข้อมูลเป้าหมาย (เช่น กลุ่ม 1 มี 55% และกลุ่ม 0 มี 45%)
 * **ความสัมพันธ์ของตัวแปร (Correlation):** ระบุตัวแปรที่มีความสัมพันธ์กับตัวแปรเป้าหมายอย่างมีนัยสำคัญ
+  <img width="1408" height="768" alt="image_62305bd8" src="https://github.com/user-attachments/assets/879e5a87-3292-4d0d-9fb2-4680e2b9dda3" />
 * **ความผิดปกติของข้อมูล:** ระบุค่าว่าง (Missing Values) หรือค่าผิดปกติ (Outliers) ที่ตรวจพบ
 
 ---
