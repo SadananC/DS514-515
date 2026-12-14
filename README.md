@@ -29,7 +29,12 @@ Sleep Data set
 
 
 ### 3.2 สมมติฐาน
-Blood Pressure, Caffeine Intake (cups/day), Alcohol Consumption (drinks/week), Screen Time Before Bed (mins), Last Meal Before Bed (hours) เป็นปัจจัยที่ส่งผลทำให้เกิดโรคเกี่ยวกับการนอน
+<img width="1408" height="768" alt="image_62305bd8" src="https://github.com/user-attachments/assets/879e5a87-3292-4d0d-9fb2-4680e2b9dda3" />
+
+1. Blood Pressure
+2. Caffeine Intake (cups/day) or Alcohol Consumption (drinks/week),
+3. Screen Time Before Bed (mins) vs Last Meal Before Bed (hours)
+4. Screen Time Before Bed / Sleep Duration เป็นปัจจัยที่ส่งผลทำให้เกิดโรคเกี่ยวกับการนอน
 
 ---
 ## 4. Data Dictionary 
