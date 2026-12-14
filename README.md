@@ -31,7 +31,7 @@ Sleep Data set
 ### 3.2 สมมติฐาน
 <img width="1408" height="768" alt="image_62305bd8" src="https://github.com/user-attachments/assets/879e5a87-3292-4d0d-9fb2-4680e2b9dda3" />
 
-จากกราฟ Correlation ปัจจัยที่ 4 ข้อนี้ส่งผลทำให้เกิดโรคเกี่ยวกับการนอนจริงหรือไม่?
+จากกราฟ Correlation ปัจจัย 4 ข้อนี้ส่งผลทำให้เกิดโรคเกี่ยวกับการนอนจริงหรือไม่?
 1. Blood Pressure
 2. Caffeine Intake (cups/day) or Alcohol Consumption (drinks/week)
 3. Screen Time Before Bed (mins) vs Last Meal Before Bed (hours)
