@@ -53,21 +53,31 @@ Sleep Data set
 | Screen Time Before Bed | Duration of screen usage before sleeping (minutes) | Ratio | 15 - 135 mins |
 | Last Meal Before Bed | Time elapsed between last meal and bedtime (hours) | Ratio | 1.0 - 4.5 hours |
 
-### Features
+### ตัวแปรเป้าหมาย (Target Variable)
+* `Sleep Disorder` / `Disorder_Encoded` (Nominal / Binary): สถานะการเกิดโรคเกี่ยวกับการนอนหลับ (`1` = Has Disorder มีภาวะอาการที่เกี่ยวกับโรคนอนหลับ, `0` = Not Disorder ภาวะปกติ)
+
+### ตัวแปรอิสระ (Features)
+| ชื่อตัวแปร (Feature) | ประเภทข้อมูล (Data Type) | คำอธิบาย (Description) |
+| :--- | :--- | :--- |
+| `Gender` | Categorical (Nominal) | เพศ (`Male` = ชาย, `Female` = หญิง) |
+| `Age` | Integer (Ratio) | อายุ (ช่วง `27 - 59` ปี) |
+| `Sleep Duration` | Float (Ratio) | จำนวนชั่วโมงการนอนหลับต่อวัน (ช่วง `5.8 - 8.5` ชั่วโมง) |
+| `Quality of Sleep` | Integer (Ordinal) | คะแนนประเมินคุณภาพการนอนหลับ (ช่วง `4 - 9` ระดับ) |
+| `Physical Activity Level` | Integer (Ratio) | ระยะเวลาการทำกิจกรรมทางกายต่อวัน (ช่วง `30 - 90` นาที) |
+| `Stress Level` | Integer (Ordinal) | คะแนนประเมินระดับความเครียด (ช่วง `3 - 8` ระดับ: `1-3` ต่ำ, `4-6` ปานกลาง, `7-8` สูง, `9-10` รุนแรงมาก) |
+| `BMI Category` | Categorical (Nominal) | หมวดหมู่ดัชนีมวลกาย (`Normal`, `Overweight`, `Obese`) |
+| `Blood Pressure` (`BP_Systolic` / `BP_Diastolic`) | String / Integer (Ratio) | ค่าความดันโลหิตตัวบนและตัวล่าง (ช่วง `115/75 - 142/92` mmHg) |
+| `Heart Rate` | Integer (Ratio) | อัตราการเต้นของหัวใจขณะพัก (ช่วง `65 - 86` bpm) |
+| `Daily Steps` | Integer (Ratio) | จำนวนก้าวเดินเฉลี่ยต่อวัน (ช่วง `3,000 - 10,000` ก้าว) |
+| `Caffeine Intake` | Integer / Float (Ratio) | ปริมาณการดื่มเครื่องดื่มที่มีคาเฟอีนต่อวัน (ช่วง `0 - 5` แก้ว/วัน) |
+| `Alcohol Consumption` | Integer / Float (Ratio) | ปริมาณการดื่มเครื่องดื่มแอลกอฮอล์ต่อสัปดาห์ (ช่วง `0 - 10` แก้ว/สัปดาห์) |
+| `Screen Time Before Bed` | Integer (Ratio) | ระยะเวลาการใช้หน้าจอก่อนเข้านอน (ช่วง `15 - 135` นาที) |
+| `Last Meal Before Bed` | Float (Ratio) | ระยะห่างระหว่างมื้ออาหารสุดท้ายจนถึงเวลาเข้านอน (ช่วง `1.0 - 4.5` ชั่วโมง) |
 
 ---
 
 ## 5. การวิเคราะห์ข้อมูลเชิงสำรวจ ( EDA)
 
-### ตัวแปรเป้าหมาย (Target Variable)
-* `ชื่อคอลัมน์เป้าหมาย` (ประเภทข้อมูล): คำอธิบายความหมาย (เช่น `1` = เกิดเหตุการณ์, `0` = ไม่เกิดเหตุการณ์)
-
-### ตัวแปรอิสระ (Features)
-| ชื่อตัวแปร (Feature) | ประเภทข้อมูล (Data Type) | คำอธิบาย (Description) |
-| :--- | :--- | :--- |
-| `Feature_1` | Integer / Float | คำอธิบายตัวแปรที่ 1 |
-| `Feature_2` | Categorical | คำอธิบายตัวแปรที่ 2 (เช่น M = ชาย, F = หญิง) |
-| `Feature_3` | Integer | คำอธิบายตัวแปรที่ 3 |
 
 ---
 
