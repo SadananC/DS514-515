@@ -34,7 +34,24 @@ Blood Pressure, Caffeine Intake (cups/day), Alcohol Consumption (drinks/week), S
 ---
 ## 4. Data Dictionary 
 ### ตัวแปรเป้าหมาย (Target Variable)
-
+| Attribute | Description | Data Type | Valid Range / Example |
+| :--- | :--- | :--- | :--- |
+| Person ID | Person Identification Number | Ordinal | 1 - 347 |
+| Gender | Gender of the person | Nominal | Male Female |
+| Age | Age of the person | Ratio | 27 - 59 year |
+| Sleep Duration | Number of hours the person sleeps (hours/day) | Ratio | 5.8 - 8.5 Hours |
+| Quality of Sleep | Rating of sleep quality | Ordinal | 4 - 9 Level |
+| Physical Activity Level | Physical activity (minutes/day) | Ratio | 30 - 90 Minute |
+| Stress Level | Rating of stress level | Ordinal | 3 - 8 Level<br>1 - 3 ระดับต่ำ (Low Stress)<br>4 - 6 ระดับปานกลาง (Moderate Stress)<br>7 - 8 ระดับสูง (High Stress)<br>9 - 10 ระดับรุนแรงมาก (Severe / Extreme Stress) |
+| BMI Category | The body Mass | Ratio | Normal OverweightObese |
+| Blood Pressure | The blood pressure | Ratio | 115/75 - 142/92 |
+| Heart Rate | The resting heart rate | Ratio | 65 - 86 bpm |
+| Daily Steps | Number of steps (per day) | Ratio | 3000 - 10000 step |
+| Sleep Disorder | Type of sleep | Nominal | Not Disorder (ภาวะปกติ)<br>Has Disoder (มีภาวะอาการที่เกี่ยวกับโรคนอนไม่หลับ)|
+| Caffeine Intake | Number of caffeinated drinks consumed (cups/day) | Ratio | 0 - 5 cups/day |
+| Alcohol Consumption | Number of alcoholic drinks consumed (drinks/week) | Ratio | 0 - 10 drinks/week |
+| Screen Time Before Bed | Duration of screen usage before sleeping (minutes) | Ratio | 15 - 135 mins |
+| Last Meal Before Bed | Time elapsed between last meal and bedtime (hours) | Ratio | 1.0 - 4.5 hours |
 
 ### Features
 
