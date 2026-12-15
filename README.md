@@ -115,6 +115,17 @@ Sleep Data set
 | **75%** | 280.75 | 50.00 | 7.80 | 85.00 | 8.00 | 75.00 | 7.00 | 72.00 | 8000.00 | 3.00 | 4.00 | 3.50 | 1.00 |
 | **max** | 374.00 | 59.00 | 8.50 | 135.00 | 9.00 | 90.00 | 8.00 | 86.00 | 10000.00 | 5.00 | 10.00 | 4.50 | 2.00 |
 
+### ตัวอย่างข้อมูล
+
+| | Person ID | Gender | Age | Sleep Duration | Screen Time Before Bed (mins) | Quality of Sleep | Physical Activity Level | Stress Level | BMI Category | Blood Pressure | Heart Rate | Daily Steps | Sleep Disorder | Caffeine Intake (cups/day) | Alcohol Consumption (drinks/week) | Last Meal Before Bed (hours) | BMI Code |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **0** | 1 | Male | 27 | 6.1 | 75 | 6 | 42 | 6 | Overweight | 126/83 | 77 | 4200 | NaN | 3 | 7 | 2.5 | 1 |
+| **1** | 2 | Male | 28 | 6.2 | 75 | 6 | 60 | 8 | Normal | 125/80 | 75 | 10000 | NaN | 3 | 2 | 2.0 | 0 |
+| **2** | 3 | Male | 28 | 6.2 | 80 | 6 | 60 | 8 | Normal | 125/80 | 75 | 10000 | NaN | 4 | 5 | 3.5 | 0 |
+| **3** | 4 | Male | 28 | 5.9 | 95 | 4 | 30 | 8 | Obese | 140/90 | 85 | 3000 | Sleep Apnea | 5 | 7 | 1.0 | 2 |
+| **4** | 5 | Male | 28 | 5.9 | 100 | 4 | 30 | 8 | Obese | 140/90 | 85 | 3000 | Sleep Apnea | 4 | 10 | 1.5 | 2 |
+
+
 ---
 ## 7. การพัฒนาโมเดล (Model Development)
 
