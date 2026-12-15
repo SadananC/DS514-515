@@ -97,6 +97,9 @@ Sleep Data set
 ### 5.2 การวิเคราะห์และแสดงผลข้อมูลด้วยกราฟ (Data Visualization)
 สร้างกราฟ **Boxplot** เพื่อตรวจสอบการกระจายตัวและค้นหาค่าผิดปกติ (Outliers) ของตัวแปรเชิงตัวเลขทั้ง 12 คอลัมน์ (ไม่รวม `Person ID`) โดยใช้เกณฑ์ `1.5 × IQR`
 
+<img width="699" height="375" alt="QI1" src="https://github.com/user-attachments/assets/e3c05322-3277-4c82-8800-651e65defdaa" />
+
+
 <img width="1081" height="656" alt="Boxplots" src="https://github.com/user-attachments/assets/8693f0f7-206d-4d59-8bc5-0d95e4ab20fe" />
 
 ---
