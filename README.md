@@ -95,7 +95,8 @@ Sleep Data set
   * **ความสัมพันธ์เชิงบวก (Positive Correlation):** ค่าความดันโลหิตตัวล่าง `BP_Diastolic` (`r = 0.71`) และตัวบน `BP_Systolic` (`r = 0.69`) มีความสัมพันธ์ในระดับสูง รองลงมาคือปริมาณการดื่มแอลกอฮอล์ `Alcohol Consumption` (`r = 0.52`) และอายุ `Age` (`r = 0.43`)
   * **ความสัมพันธ์เชิงลบ (Negative Correlation):** ระยะห่างมื้ออาหารสุดท้ายก่อนนอน `Last Meal Before Bed` (`r = -0.39`), ระยะเวลาการนอน `Sleep Duration` (`r = -0.34`) และคุณภาพการนอน `Quality of Sleep` (`r = -0.31`)
   * **ความสัมพันธ์ระหว่างตัวแปรต้น (Multicollinearity):** ระยะเวลาการนอน (`Sleep Duration`) สัมพันธ์เชิงลบอย่างมากกับระดับกิจกรรมทางกาย (`r = -0.90`), คุณภาพการนอน (`r = -0.90`) และระดับความเครียด (`r = -0.81`)
-*     
+
+     
   <img width="1408" height="768" alt="image_62305bd8" src="https://github.com/user-attachments/assets/879e5a87-3292-4d0d-9fb2-4680e2b9dda3" />
   
 * **ความผิดปกติของข้อมูล:**
