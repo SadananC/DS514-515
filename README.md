@@ -45,24 +45,24 @@
 | Blood Pressure | The blood pressure | Ratio | 115/75 - 142/92 |
 | Heart Rate | The resting heart rate | Ratio | 65 - 86 bpm |
 | Daily Steps | Number of steps (per day) | Ratio | 3000 - 10000 step |
-| Sleep Disorder | Type of sleep | Nominal | Not Disorder (ภาวะปกติ)<br>Has Disoder (มีภาวะอาการที่เกี่ยวกับโรคนอนไม่หลับ)|
+| Sleep Disorder | Type of sleep | Nominal | No Disorder (ภาวะปกติ)<br>Has Disoder (มีภาวะอาการที่เกี่ยวกับโรคนอนไม่หลับ)|
 | Caffeine Intake | Number of caffeinated drinks consumed (cups/day) | Ratio | 0 - 5 cups/day |
 | Alcohol Consumption | Number of alcoholic drinks consumed (drinks/week) | Ratio | 0 - 10 drinks/week |
 | Screen Time Before Bed | Duration of screen usage before sleeping (minutes) | Ratio | 15 - 135 mins |
 | Last Meal Before Bed | Time elapsed between last meal and bedtime (hours) | Ratio | 1.0 - 4.5 hours |
 
 ### 🎯 ตัวแปรเป้าหมาย (Target Variable)
-* `Sleep Disorder` / `Disorder_Encoded` (Nominal / Binary): สถานะการเกิดโรคเกี่ยวกับการนอนหลับ (`1` = Has Disorder มีภาวะอาการที่เกี่ยวกับโรคนอนหลับ, `0` = Not Disorder ภาวะปกติ)
+* `Sleep Disorder` / `Disorder_Encoded` (Nominal / Binary): สถานะการเกิดโรคเกี่ยวกับการนอนหลับ (`1` = Has Disorder มีภาวะอาการที่เกี่ยวกับโรคนอนหลับ, `0` = No Disorder ภาวะปกติ)
 
 | Attribute | Description | Data Type | Valid Range / Example |
 | :--- | :--- | :--- | :--- |
-| `Sleep Disorder` | Type of sleep | Nominal | `Not Disorder` (ภาวะปกติ)<br>`Has Disorder` (มีภาวะอาการที่เกี่ยวกับโรคนอนไม่หลับ) |
+| `Sleep Disorder` | Type of sleep | Nominal | `No Disorder` (ภาวะปกติ)<br>`Has Disorder` (มีภาวะอาการที่เกี่ยวกับโรคนอนไม่หลับ) |
 
 ### 📊 ตัวแปรอิสระ (Features)
 
 | Attribute | Description | Data Type | Valid Range / Example |
 | :--- | :--- | :--- | :--- |
-| `Person ID` | Person Identification Number | Ordinal | `1 - 347` |
+| `Person ID` | Person Identification Number | Ordinal | `1 - 374` |
 | `Gender` | Gender of the person | Nominal | `Male`, `Female` |
 | `Age` | Age of the person | Ratio | `27 - 59` year |
 | `Sleep Duration` | Number of hours the person sleeps (hours/day) | Ratio | `5.8 - 8.5` Hours |
@@ -129,7 +129,7 @@
   
 * **ความผิดปกติของข้อมูล:**
   * แยกคอลัมน์ `Blood Pressure` ออกเป็น `BP_Systolic` และ `BP_Diastolic` เพื่อให้อยู่ในรูปแบบตัวเลข
-  * แปลงคอลัมน์เป้าหมาย `Sleep Disorder` เป็น `Disorder_Encoded` (`1` = Has Disorder, `0` = Not Disorder)
+  * แปลงคอลัมน์เป้าหมาย `Sleep Disorder` เป็น `Disorder_Encoded` (`1` = Has Disorder, `0` = No Disorder)
   * ไม่พบค่าว่าง (Missing Values) ใน raw dataset แต่พบว่าค่า 'None' แทนคนไม่เป็นโรคในคอลัมน์ `Sleep Disorder` จำนวน 219 รายการ (58.60%) ถูกตีความเป็นค่า Missing Values จึงแทนที่ด้วย 'No Disorder' เพื่อให้โมเดลประมวลผลได้อย่างถูกต้อง และไม่พบค่าผิดปกติ (Outliers) ที่ส่งผลกระทบต่อการวิเคราะห์ เช่น ระยะเวลาการนอน (`Sleep Duration`) มีค่าอยู่ระหว่าง 5.8 ถึง 8.5 ชั่วโมง ซึ่งสอดคล้องกับพฤติกรรมการนอนของคนทั่วไป หรือ การบริโภคคาเฟอีนอยู่ที่ 1.93 แก้ว/วัน (สูงสุด 5 แก้ว/วัน) การบริโภคแอลกอฮอล์เฉลี่ยอยู่ที่ 2.71 แก้ว/สัปดาห์ (สูงสุด 10 แก้ว/สัปดาห์) ซึ่งไม่มีข้อมูลตัวเลขติดลบหรือตัวเลขที่สูงเกินจริง
 
  ### ตารางสรุปค่าสถิติพื้นฐาน (Descriptive Statistics)
