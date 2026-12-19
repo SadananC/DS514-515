@@ -34,7 +34,7 @@
 ### ตัวแปรเป้าหมาย (Target Variable)
 | Attribute | Description | Data Type | Valid Range / Example |
 | :--- | :--- | :--- | :--- |
-| Person ID | Person Identification Number | Ordinal | 1 - 347 |
+| Person ID | Person Identification Number | Ordinal | 1 - 374 |
 | Gender | Gender of the person | Nominal | Male Female |
 | Age | Age of the person | Ratio | 27 - 59 year |
 | Sleep Duration | Number of hours the person sleeps (hours/day) | Ratio | 5.8 - 8.5 Hours |
